@@ -11,4 +11,4 @@
 | 7 | P5 | Rosemary Melhado: confirm Jamaican birth, find parents | Jamaica civil registration; Jewish community records of Jamaica | Open |
 | 8 | P4+P5 | Their marriage, and when the family left Jamaica | Jamaica civil registration; US/UK passenger lists and naturalization | Open |
 | 9 | P7 | Harriet's maiden name | Heather / family; Sallie's birth or marriage record | Open |
-| 10 | P6+P7 | John and Harriet Swisher: dates, places, marriage | FamilySearch, census, Find a Grave | Open |
+| 10 | P6+P7 | John and Harriet Swisher: dates, places, marriage | Michigan: FamilySearch Michigan births, marriages and deaths; US census; Seeking Michigan (Archives of Michigan) death records; Find a Grave | Open |

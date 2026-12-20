@@ -32,6 +32,7 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
   records as well as civil ones [Hypothesis: surname only, untested]
 
 ### P6. John Swisher
+- Residence: Michigan, the Swisher family [Likely: Family (John), 2026-12-20]; county not yet known
 - Father of P3 Sallie Kay Swisher [Likely: Family (John)]
 
 ### P7. Harriet (maiden name unknown)
