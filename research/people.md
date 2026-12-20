@@ -21,7 +21,18 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Parents: unknown (P6, P7)
 
 ## Generation 3: grandparents
-### P4. Father of Colin David Durie: unknown
-### P5. Mother of Colin David Durie: unknown
-### P6. Father of Sallie Kay Swisher: unknown
-### P7. Mother of Sallie Kay Swisher: unknown
+### P4. Alexander Walter Durie
+- Birth: Jamaica [Likely: Family (John), 2026-12-20]
+- Father of P2 Colin David Durie [Likely: Family (John)]
+
+### P5. Rosemary Melhado
+- Birth: probably Jamaica [Hypothesis: Family (John) said "most likely"]
+- Mother of P2 Colin David Durie [Likely: Family (John)]
+- Melhado is a long-established Sephardic Jewish surname in Jamaica, which may point to synagogue
+  records as well as civil ones [Hypothesis: surname only, untested]
+
+### P6. John Swisher
+- Father of P3 Sallie Kay Swisher [Likely: Family (John)]
+
+### P7. Harriet (maiden name unknown)
+- Mother of P3 Sallie Kay Swisher [Likely: Family (John)]

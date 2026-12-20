@@ -34,7 +34,8 @@ parent–child link counts as Confirmed only when **one record names both genera
 
 ## Where the research stands
 
-Just started: three of 255 ancestral positions are filled (Heather and her parents). Next is
-Heather's four grandparents.
+Just started: seven of 255 ancestral positions are filled, complete through Heather's four
+grandparents. All of it so far is from family knowledge and still needs records. The Durie side
+runs back to Jamaica.
 
 The method and layout follow [jacobs-genealogy](https://github.com/GopherEverett/jacobs-genealogy).

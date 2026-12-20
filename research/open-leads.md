@@ -4,6 +4,11 @@
 |---|--------|------|---------------|--------|
 | 1 | P2, P3 | Birth years and places for Colin and Sallie | Heather / family | Open |
 | 2 | P2+P3 | Their marriage record: date, place, both sets of parents | FamilySearch, county marriage indexes | Open |
-| 3 | P4-P7 | Names of Heather's four grandparents | Heather / family, then records | Open |
+| 3 | P4-P7 | Names of Heather's four grandparents | Family (John) | Done |
 | 4 | All | Family photos, papers, Bibles, obituaries already in the family | Heather / family | Open |
 | 5 | All | A living relative to interview | Heather | Open |
+| 6 | P4 | Alexander Walter Durie: birth date and parish in Jamaica | FamilySearch "Jamaica, Civil Registration Birth, Marriage, and Death Records, 1880-1999"; Jamaica Registrar General | Open |
+| 7 | P5 | Rosemary Melhado: confirm Jamaican birth, find parents | Jamaica civil registration; Jewish community records of Jamaica | Open |
+| 8 | P4+P5 | Their marriage, and when the family left Jamaica | Jamaica civil registration; US/UK passenger lists and naturalization | Open |
+| 9 | P7 | Harriet's maiden name | Heather / family; Sallie's birth or marriage record | Open |
+| 10 | P6+P7 | John and Harriet Swisher: dates, places, marriage | FamilySearch, census, Find a Grave | Open |
