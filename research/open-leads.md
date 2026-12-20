@@ -13,5 +13,9 @@
 | 9 | P7 | Harriet's maiden name | Family (John): Dean | Done |
 | 10 | P6+P7 | John and Harriet Swisher: dates, places, marriage | Michigan: FamilySearch Michigan births, marriages and deaths; US census; Seeking Michigan (Archives of Michigan) death records; Find a Grave | Open |
 | 11 | P6+P7 | John Swisher and Harriet Emily Dean: Detroit marriage record, which should name both sets of parents | FamilySearch Michigan marriage collections; Ancestry "Michigan, U.S., Marriage Records, 1867-1952"; Wayne County Clerk (Detroit) | Open |
-| 12 | P6 | John Swisher b. 1918: WWII draft registration (1940-42) gives exact birth date and place | FamilySearch / Fold3 "US WWII Draft Cards Young Men, 1940-1947" | Open |
-| 13 | P6, P7 | 1940 and 1950 censuses: John and Harriet, single or married, Detroit area | FamilySearch | Open |
+| 12 | P6 | WWII draft registration | FOUND: b. 23 June 1919, Ann Arbor | Done |
+| 13 | P6, P7 | 1940 and 1950 censuses | FOUND: 1950 Ann Arbor names Sallie (Sara K) | Done; view 1950 image |
+| 14 | P6+P7 | Marriage 1940-42 not in FamilySearch indexes. Try Ancestry "Michigan Marriage Records 1867-1952" and Washtenaw as well as Wayne County | Ancestry (John signs in); Wayne and Washtenaw County Clerks | Open |
+| 15 | P12-P15 | Records for the Kirkpatrick and Hurd maiden names (both from a shared tree) | 1911 Iowa marriage, Black Hawk Co.; Dean-Hurd marriage, Clinton Co. MI; death certificates | Open |
+| 16 | P4 | "Walter A Durie", b. ~1920-22 Jamaica, arrivals at New York in 1929 and 1948: same man as Alexander Walter? | NY Passenger Lists images on FamilySearch | Open |
+| 17 | P2 | Colin D Durie arrival at New York 1953: view the image for his parents and birthplace | FamilySearch image | Open |
