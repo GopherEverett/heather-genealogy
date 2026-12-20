@@ -8,16 +8,18 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 
 ## Generation 1
 ### P1. Heather Elizabeth Durie (home person)
+- Birth: 15 Dec 1974, place to record [Likely: Family (John), 2026-12-20]
 - Married name Heather Durie Jacobs [Likely: Family (John)]
 - Daughter of P2 and P3 [Likely: Family (John)]
 
 ## Generation 2: parents
 ### P2. Colin David Durie
-- Birth: 19 April, year and place to record [Likely: Family (John)]
+- Birth: 19 April 1949, place to record [Likely: Family (John)]
 - Parents: unknown (P4, P5)
 
 ### P3. Sallie Kay Swisher
-- Birth: 8 February, year and place to record [Likely: Family (John)]
+- Birth: 8 February 1949, place to record [Likely: Family (John)]
+- Spelled both Sallie and Sally in family notes; check which the records use
 - Parents: unknown (P6, P7)
 
 ## Generation 3: grandparents
@@ -35,5 +37,6 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Residence: Michigan, the Swisher family [Likely: Family (John), 2026-12-20]; county not yet known
 - Father of P3 Sallie Kay Swisher [Likely: Family (John)]
 
-### P7. Harriet (maiden name unknown)
+### P7. Harriet Emily Dean
+- Maiden name Dean [Likely: Family (John), 2026-12-20]
 - Mother of P3 Sallie Kay Swisher [Likely: Family (John)]
