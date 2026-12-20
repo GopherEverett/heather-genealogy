@@ -19,7 +19,7 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 
 ### P3. Sallie Kay Swisher
 - Birth: 8 February 1949, place to record [Likely: Family (John)]
-- Spelled both Sallie and Sally in family notes; check which the records use
+- Spelling is Sallie, not Sally [Likely: Family (John), 2026-12-20]
 - Parents: unknown (P6, P7)
 
 ## Generation 3: grandparents
