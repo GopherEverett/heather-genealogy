@@ -37,6 +37,9 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Residence: Michigan, the Swisher family [Likely: Family (John), 2026-12-20]; county not yet known
 - Father of P3 Sallie Kay Swisher [Likely: Family (John)]
 
+### Marriage of P6 and P7
+- Detroit, Wayne County, Michigan; date not yet known, probably before Sallie's birth in 1949 [Likely: Family (John), 2026-12-20]
+
 ### P7. Harriet Emily Dean
 - Maiden name Dean [Likely: Family (John), 2026-12-20]
 - Mother of P3 Sallie Kay Swisher [Likely: Family (John)]

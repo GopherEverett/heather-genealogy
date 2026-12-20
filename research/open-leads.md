@@ -12,4 +12,4 @@
 | 8 | P4+P5 | Their marriage, and when the family left Jamaica | Jamaica civil registration; US/UK passenger lists and naturalization | Open |
 | 9 | P7 | Harriet's maiden name | Family (John): Dean | Done |
 | 10 | P6+P7 | John and Harriet Swisher: dates, places, marriage | Michigan: FamilySearch Michigan births, marriages and deaths; US census; Seeking Michigan (Archives of Michigan) death records; Find a Grave | Open |
-| 11 | P6+P7 | John Swisher and Harriet Emily Dean: marriage record naming both sets of parents | Michigan county marriage records, FamilySearch | Open |
+| 11 | P6+P7 | John Swisher and Harriet Emily Dean: Detroit marriage record, which should name both sets of parents | FamilySearch Michigan marriage collections; Ancestry "Michigan, U.S., Marriage Records, 1867-1952"; Wayne County Clerk (Detroit) | Open |
