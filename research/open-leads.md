@@ -16,6 +16,9 @@
 | 12 | P6 | WWII draft registration | FOUND: b. 23 June 1919, Ann Arbor | Done |
 | 13 | P6, P7 | 1940 and 1950 censuses | FOUND: 1950 Ann Arbor names Sallie (Sara K) | Done; view 1950 image |
 | 14 | P6+P7 | Marriage 1940-42 not in FamilySearch indexes. Try Ancestry "Michigan Marriage Records 1867-1952" and Washtenaw as well as Wayne County | Ancestry (John signs in); Wayne and Washtenaw County Clerks | Open |
-| 15 | P12-P15 | Records for the Kirkpatrick and Hurd maiden names (both from a shared tree) | 1911 Iowa marriage, Black Hawk Co.; Dean-Hurd marriage, Clinton Co. MI; death certificates | Open |
-| 16 | P4 | "Walter A Durie", b. ~1920-22 Jamaica, arrivals at New York in 1929 and 1948: same man as Alexander Walter? | NY Passenger Lists images on FamilySearch | Open |
+| 15 | P12-P15 | Kirkpatrick and Hurd maiden names | FOUND: 1911 Iowa and 1915 Michigan marriages, both naming parents | Done |
+| 16 | P4 | Walter Alexander Durie (name confirmed by John): view the 1948 and 1929 arrival images for birth date, parents, address | NY Passenger Lists images on FamilySearch | Open |
 | 17 | P2 | Colin D Durie arrival at New York 1953: view the image for his parents and birthplace | FamilySearch image | Open |
+| 18 | P4+P5 | Durie-Melhado marriage, probably ~1947-48 in New York or Connecticut | NYC Marriage Index (1950-95 on FamilySearch; earlier at NYC Municipal Archives / reclaimtherecords); Connecticut | Open |
+| 19 | P5 | Test the Rosemary Melhado (b. ~1929 NY, father Colin Melhado) candidate | Ask Heather: was her grandmother's father named Colin? Did she grow up in Westport or Great Neck? | Open |
+| 20 | P24-P31 | Gen 5 couples: dates, places, census households | Kansas/Iowa censuses (Swisher, Kirkpatrick); Michigan censuses (Dean in Traverse City, Hurd in Clinton Co.) | Open |

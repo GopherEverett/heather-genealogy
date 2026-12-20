@@ -34,8 +34,8 @@ parent–child link counts as Confirmed only when **one record names both genera
 
 ## Where the research stands
 
-Eleven of 255 ancestral positions are filled, complete through Heather's grandparents. The
-Swisher side is now documented in Ann Arbor and Detroit back to Heather's great-grandparents. The
-Durie side runs back to Jamaica and still rests on family knowledge.
+Nineteen of 255 ancestral positions are filled. The Swisher and Dean side is documented through
+five generations, back to Kansas, Iowa and Michigan. The Durie side runs back to Jamaica and still
+rests mostly on family knowledge, with strong leads in passenger lists and the 1940 census.
 
 The method and layout follow [jacobs-genealogy](https://github.com/GopherEverett/jacobs-genealogy).

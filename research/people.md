@@ -16,7 +16,7 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 ### P2. Colin David Durie
 - Birth: 19 April 1949, place to record [Likely: Family (John)]; "Colin D Durie, b. 19 April 1949" [Confirmed: United States Public Records 1970-2009 index, https://www.familysearch.org/ark:/61903/1:1:KLCM-LRX]
 - A "Colin D Durie" arrives at New York in 1953 [Hypothesis: NY Passenger Lists index, https://www.familysearch.org/ark:/61903/1:1:2H7P-P6R; image not yet viewed]
-- Son of P4 Alexander Walter Durie and P5 Rosemary Melhado [Likely: Family (John)]
+- Son of P4 Walter Alexander Durie and P5 Rosemary Melhado [Likely: Family (John)]
 
 ### P3. Sallie Kay Swisher
 - Birth: 8 February 1949, place to record [Likely: Family (John)]
@@ -25,8 +25,13 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Named as his daughter in her father's obituary [Likely: Ann Arbor News, 11 Sep 1986, via tree note]
 
 ## Generation 3: grandparents
-### P4. Alexander Walter Durie
-- Birth: Jamaica [Likely: Family (John), 2026-12-20]
+### P4. Walter Alexander Durie
+- Name order is Walter Alexander [Likely: Family (John), corrected 2026-12-20]
+- Birth: Jamaica [Likely: Family (John), 2026-12-20]; about 1920-22, Kingston [Likely: records below, if they are him]
+- "Walter Durie", 19, b. Kingston, Jamaica, crossing from Canada at Montreal, 4 Jun 1939, ship Lady Rodney [Likely: US Border Crossings index, https://www.familysearch.org/ark:/61903/1:1:XPMK-SQ7]
+- "Walter Alexander Durie", 26, b. Jamaica, arriving New York 1948 [Likely: NY Passenger Lists index, https://www.familysearch.org/ark:/61903/1:1:QVP8-ZLN1. Image not yet viewed]
+- Also "Walter A Durie", b. ~1920 Jamaica, arriving New York 1929, and "W A Durie" at San Francisco 1937 [Hypothesis: same man as a child/youth]
+- A Walter Randolph Durie, b. ~1876, British, travelled often between Jamaica and the US 1908-1920, and a Doris Durie was born at Kingston about 1898: possibly his father and aunt [Hypothesis: surname and place only]
 - Father of P2 Colin David Durie [Likely: Family (John)]
 
 ### P5. Rosemary Melhado
@@ -34,6 +39,9 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Mother of P2 Colin David Durie [Likely: Family (John)]
 - Melhado is a long-established Sephardic Jewish surname in Jamaica, which may point to synagogue
   records as well as civil ones [Hypothesis: surname only, untested]
+- Candidate: Rosemary Melhado, 11, b. ~1929 New York, daughter of Colin Melhado (47, b. Jamaica) and Mary (31, b. New York),
+  sister Colleen, at Westport, Connecticut, in 1940; in Great Neck, NY in 1935 [Hypothesis: 1940 census index, https://www.familysearch.org/ark:/61903/1:1:K71S-VR8].
+  Fits the age for a son born 1949, and Heather's father is named Colin. Nothing yet links her to Walter Durie.
 
 ### P6. John Edgar Swisher Jr (also styled John Edgar Swisher II)
 - Birth: **23 June 1919, Ann Arbor, Michigan** [Confirmed: Michigan WWII Draft Registration, 16 Oct 1940, Ann Arbor, https://www.familysearch.org/ark:/61903/1:1:QPTX-MLZK; SSDI agrees]
@@ -68,16 +76,29 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 ## Generation 4: great-grandparents
 ### P12. John Edgar Swisher Sr
 - Father of P6 [Confirmed: 1920, 1930, 1940 censuses]
-- 1883-1966 [Hypothesis: shared tree LHRB-HL9]
+- Birth: about 1883, La Cygne, Kansas [Confirmed: Iowa County Marriages index, https://www.familysearch.org/ark:/61903/1:1:XJ8D-NW5]; 1883-1966 [Hypothesis: shared tree LHRB-HL9]
+- Married P13 25 Sep 1911, Waterloo, Black Hawk Co., Iowa [Confirmed: same record]
+- Son of P24 Adolph I. Swisher and P25 Julia V. Hungerford [Confirmed: same record]
 
 ### P13. Elizabeth Catharine Kirkpatrick
 - "Elizabeth K. Swisher", mother of P6 [Confirmed: 1930, 1940 censuses]
-- Maiden name Kirkpatrick, 1881-1974, married P12 25 Sep 1911 at Waterloo, Black Hawk Co., Iowa [Hypothesis: shared tree K41X-F1G]
+- Birth: about 1883, Cedar Rapids, Iowa [Confirmed: 1911 marriage index; the tree says 1881]
+- Daughter of P26 Oliver Thomas Kirkpatrick and P27 Arabelle Sopheonia Leach [Confirmed: 1911 marriage index]
 
 ### P14. Samuel Mills Dean
 - "Samuel M Dean", father of P7 [Confirmed: 1930 census]
-- 1891-1949 [Hypothesis: shared tree KZFH-89L]
+- Birth: about 1891, Traverse City, Michigan [Confirmed: Michigan Marriages 1868-1925 index, https://www.familysearch.org/ark:/61903/1:1:N3PM-WJZ]; d. 1949 [Hypothesis: tree KZFH-89L]
+- Married P15 25 Aug 1915, DeWitt, Clinton Co., Michigan [Confirmed: same record]
+- Son of P28 Walter W. Dean and P29 Emily Burroughs (indexed also as "Birringhs") [Confirmed: same record]
 
 ### P15. Frances E. Hurd
-- "Frances H Dean", mother of P7 [Confirmed: 1930 census]
-- Maiden name Hurd, 1893-1962, married P14 before 1917, probably DeWitt, Clinton Co., Michigan [Hypothesis: shared tree 2ZVP-GHL]
+- "Frances H Dean", mother of P7 [Confirmed: 1930 census]; maiden name Hurd also on Harriet's Social Security file [Confirmed: NUMIDENT index]
+- Birth: about 1893, Clinton County, Michigan [Confirmed: 1915 marriage index]; d. 1962 [Hypothesis: tree 2ZVP-GHL]
+- Daughter of P30 Frank L. Hurd and P31 Harriet Goodsell [Confirmed: 1915 marriage index]
+
+## Generation 5: great-great-grandparents
+Each named only once so far, as a parent on their child's marriage record. No dates or places yet.
+### P24. Adolph I. Swisher / P25. Julia V. Hungerford
+### P26. Oliver Thomas Kirkpatrick / P27. Arabelle Sopheonia Leach
+### P28. Walter W. Dean / P29. Emily Burroughs
+### P30. Frank L. Hurd / P31. Harriet Goodsell

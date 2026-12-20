@@ -12,3 +12,8 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-20 | FamilySearch | P4 | Alexander Walter Durie | No exact match; Walter A Durie b. ~1920 Jamaica in NY arrivals 1929, 1948 |
 | 2026-12-20 | FamilySearch | P4+P5 | Durie x spouse Melhado | Nothing relevant |
 | 2026-12-20 | FamilySearch | P2 | Colin Durie b. 1948-50 | FOUND: public-records index b. 19 Apr 1949; NY arrival 1953 |
+| 2026-12-20 | FamilySearch | P4 | surname Durie, any place Jamaica | 77 hits: Walter Durie b. ~1920 Kingston (1939, 1948 arrivals); Walter Randolph Durie b. 1876 family |
+| 2026-12-20 | FamilySearch | P5 | Rosemary Melhado | Candidate: b. ~1929 NY, father Colin Melhado b. Jamaica, 1940 Westport CT |
+| 2026-12-20 | FamilySearch | P4+P5 | Durie, spouse Rosemary | Nothing relevant |
+| 2026-12-20 | FamilySearch | P12+P13 | John Swisher x Kirkpatrick | FOUND: 1911 Waterloo IA marriage naming both sets of parents |
+| 2026-12-20 | FamilySearch | P14+P15 | Samuel Dean x Frances Hurd | FOUND: 1915 DeWitt MI marriage naming both sets of parents |
