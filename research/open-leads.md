@@ -20,5 +20,9 @@
 | 16 | P4 | Walter Alexander Durie (name confirmed by John): view the 1948 and 1929 arrival images for birth date, parents, address | NY Passenger Lists images on FamilySearch | Open |
 | 17 | P2 | Colin D Durie arrival at New York 1953: view the image for his parents and birthplace | FamilySearch image | Open |
 | 18 | P4+P5 | Durie-Melhado marriage, probably ~1947-48 in New York or Connecticut | NYC Marriage Index (1950-95 on FamilySearch; earlier at NYC Municipal Archives / reclaimtherecords); Connecticut | Open |
-| 19 | P5 | Test the Rosemary Melhado (b. ~1929 NY, father Colin Melhado) candidate | Ask Heather: was her grandmother's father named Colin? Did she grow up in Westport or Great Neck? | Open |
+| 19 | P5 | Test the Rosemary Melhado candidate | Family (Colin Durie): father Colin, grew up in Westport | Done |
 | 20 | P24-P31 | Gen 5 couples: dates, places, census households | Kansas/Iowa censuses (Swisher, Kirkpatrick); Michigan censuses (Dean in Traverse City, Hurd in Clinton Co.) | Open |
+| 21 | P5 | Rosemary's 1929 New York birth record, naming Colin Melhado and Mary Zeman | NYC birth index (Reclaim the Records / NYC Municipal Archives) | Open |
+| 22 | P10, P20 | Colin's 1891 Kingston birth registration naming Reginald and the mother | FamilySearch "Jamaica, Civil Registration, 1878-2000" (images, partly indexed) | Open |
+| 23 | P10 | The six Melhado brothers; who died in WWI | Commonwealth War Graves Commission; UK RAF and Army records; ship lists 1917-22 | Open |
+| 24 | P20 | Bushy Park estate and Devon House purchase | Jamaica Archives (Spanish Town) deeds; Jamaica Gleaner archive 1923-28 | Open |

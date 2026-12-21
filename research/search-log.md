@@ -17,3 +17,5 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-20 | FamilySearch | P4+P5 | Durie, spouse Rosemary | Nothing relevant |
 | 2026-12-20 | FamilySearch | P12+P13 | John Swisher x Kirkpatrick | FOUND: 1911 Waterloo IA marriage naming both sets of parents |
 | 2026-12-20 | FamilySearch | P14+P15 | Samuel Dean x Frances Hurd | FOUND: 1915 DeWitt MI marriage naming both sets of parents |
+| 2026-12-20 | FamilySearch | P10 | Colin Melhado | FOUND: b. 7 Jun 1891 Kingston; naturalization 1946; draft 1942; divorce 1936; NUMIDENT names Mary Zeman |
+| 2026-12-20 | Web | P20 | Reginald Melhado Devon House | jamaicagreathouses.com: bought Devon House 1923, sold 1928 |

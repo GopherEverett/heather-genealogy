@@ -39,9 +39,27 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Mother of P2 Colin David Durie [Likely: Family (John)]
 - Melhado is a long-established Sephardic Jewish surname in Jamaica, which may point to synagogue
   records as well as civil ones [Hypothesis: surname only, untested]
-- Candidate: Rosemary Melhado, 11, b. ~1929 New York, daughter of Colin Melhado (47, b. Jamaica) and Mary (31, b. New York),
-  sister Colleen, at Westport, Connecticut, in 1940; in Great Neck, NY in 1935 [Hypothesis: 1940 census index, https://www.familysearch.org/ark:/61903/1:1:K71S-VR8].
-  Fits the age for a son born 1949, and Heather's father is named Colin. Nothing yet links her to Walter Durie.
+- Called "Oma" in the family. Grew up in Westport, Connecticut; her father was Colin Melhado [Likely: Family (Colin Durie, via John), 2026-12-20]
+- Rosemary Melhado, 11, b. ~1929 New York, daughter of Colin Melhado (47, b. Jamaica) and Mary (31, b. New York),
+  sister Colleen, at Westport, Connecticut, in 1940; in Great Neck, NY in 1935 [Likely: 1940 census index, https://www.familysearch.org/ark:/61903/1:1:K71S-VR8].
+  Graded Likely, not Confirmed: the family confirms Westport and her father's name, but no single record yet names her both as Colin Melhado's daughter and as Colin Durie's mother.
+- So "born most likely Jamaica" was probably her father's birthplace, not hers: the census and a 1932 passenger list give New York [Likely]
+- Sister: Colleen Irene Melhado, b. 12 Feb 1928 New York, d. 2006 [Confirmed: NUMIDENT index]
+
+### P10. Colin Clancarty Melhado
+- Birth: 7 June 1891, Kingston, Jamaica [Confirmed: Connecticut naturalization index; WWII draft registration 1942, Westport, as "Colin Clancarty Melhado"; SSDI]
+- RAF service record, 24 Aug 1918 [Likely: UK RAF Service Records index, same birth date]
+- Arrivals at New York 1917, 1920, 1922, 1927, 1932, 1935, 1937; Miami by air 1937-38 [Likely: passenger indexes]
+- Married P11 Mary 10 June 1926; divorce, Dade Co., Florida, 23 Dec 1936 [Confirmed: Florida Divorce 1927-1950 index]
+- Later wife: Marian Theresa [Likely: Connecticut naturalization index]
+- Naturalized 10 Jan 1946, Bridgeport, Connecticut [Confirmed: index]
+- Death: Oct 1973, Onondaga Co., New York [Likely: SSDI]
+- One of six brothers who came to the US; one or two died in the First World War [Likely: Family (Colin Durie); the account says both]
+- Son of P20 Reginald Melhado [Likely: Family (Colin Durie)]
+
+### P11. Mary Zeman
+- "Mary Melhado", 31, b. New York, wife of Colin, 1940 Westport [Confirmed: 1940 census index]
+- Maiden name Zeman [Confirmed: NUMIDENT index for daughter Colleen, naming Mary Zeman and Colin C Melhado]
 
 ### P6. John Edgar Swisher Jr (also styled John Edgar Swisher II)
 - Birth: **23 June 1919, Ann Arbor, Michigan** [Confirmed: Michigan WWII Draft Registration, 16 Oct 1940, Ann Arbor, https://www.familysearch.org/ark:/61903/1:1:QPTX-MLZK; SSDI agrees]
@@ -95,6 +113,12 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - "Frances H Dean", mother of P7 [Confirmed: 1930 census]; maiden name Hurd also on Harriet's Social Security file [Confirmed: NUMIDENT index]
 - Birth: about 1893, Clinton County, Michigan [Confirmed: 1915 marriage index]; d. 1962 [Hypothesis: tree 2ZVP-GHL]
 - Daughter of P30 Frank L. Hurd and P31 Harriet Goodsell [Confirmed: 1915 marriage index]
+
+### P20. Reginald Melhado
+- Father of P10 [Likely: Family (Colin Durie)]
+- Family held the Bushy Park estate near Old Harbour, Jamaica, and bought Devon House after selling it [Likely: Family (Colin Durie)]
+  (note: Old Harbour is in St Catherine parish, on the Clarendon border)
+- "The mansion was sold to Reginald Melhado in 1923"; he kept 11 acres and sold it in 1928 to Cecil Lindo [Likely: jamaicagreathouses.com/devonhouse]
 
 ## Generation 5: great-great-grandparents
 Each named only once so far, as a parent on their child's marriage record. No dates or places yet.
