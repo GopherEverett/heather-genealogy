@@ -55,7 +55,7 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - RAF service record, 24 Aug 1918 [Likely: UK RAF Service Records index, same birth date]
 - Arrivals at New York 1917, 1920, 1922, 1927, 1932, 1935, 1937; Miami by air 1937-38 [Likely: passenger indexes]
 - Married P11 Mary 10 June 1926; divorce, Dade Co., Florida, 23 Dec 1936 [Confirmed: Florida Divorce 1927-1950 index]
-- Later wife: Marian Theresa [Likely: Connecticut naturalization index]
+- Wife on the 1946 naturalization indexed as "Marian Theresa", probably a misreading of Mary Theresa [Likely]
 - Naturalized 10 Jan 1946, Bridgeport, Connecticut [Confirmed: index]
 - Death: Oct 1973, Onondaga Co., New York [Likely: SSDI]
 - One of six brothers who came to the US; one or two died in the First World War [Likely: Family (Colin Durie); the account says both]
@@ -66,9 +66,13 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Brother 2nd Lt Owen Stirling Melhado, 5th Bn attd 11th Bn Yorkshire Regiment, died 7 Dec 1915 at Cottonera Hospital, Malta, of wounds received at Suvla Bay, Gallipoli; buried Marsa Jewish Cemetery, Malta, grave 7; son of Reginald and Irene Melhado, of Devon House, Halfway Tree, Kingston [Confirmed: CWGC casualty 116721; jewsfww.uk/owen-stirling-melhado-2862.php]
   This fits "1 died in war". A Lew Jack Melhado (d. 1918) is a different family (son of Johnas Melhado).
 
-### P11. Mary Zeman
+### P11. Mary Theresa Zeman
 - "Mary Melhado", 31, b. New York, wife of Colin, 1940 Westport [Confirmed: 1940 census index]
 - Maiden name Zeman [Confirmed: NUMIDENT index for daughter Colleen, naming Mary Zeman and Colin C Melhado]
+- Married "Colin Clancarty Milhardo" 10 June 1926, Manhattan; bride b. ~1908 Brooklyn, daughter of Victor and Rosalie Abrams [Confirmed: NYC Marriage Records 1829-1938 index]
+- Birth 26 Oct 1907, death 11 Jan 1961; Fresh Pond Crematory, Middle Village, Queens, as "Mary Theresa Zeman Melhado" [Likely: Find a Grave index]
+- 1920: Manhattan, daughter of Victor B. and "Rosalyn" Zeman [Confirmed: 1920 census index]
+- The 1936 Florida divorce index and the 1940 census showing them married in the same house don't sit easily together; they may have reconciled [Hypothesis]
 
 ### P6. John Edgar Swisher Jr (also styled John Edgar Swisher II)
 - Birth: **23 June 1919, Ann Arbor, Michigan** [Confirmed: Michigan WWII Draft Registration, 16 Oct 1940, Ann Arbor, https://www.familysearch.org/ark:/61903/1:1:QPTX-MLZK; SSDI agrees]
@@ -137,7 +141,26 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 
 ## Generation 5: great-great-grandparents
 Each named only once so far, as a parent on their child's marriage record. No dates or places yet.
-### P24. Adolph I. Swisher / P25. Julia V. Hungerford
+### P24. Adolphus Irving Swisher / P25. Julia V. Hungerford
+- Adolphus b. 10 May 1853 Ohio, d. 6 Jun 1933, buried Forest Hill, Ann Arbor [Likely: Find a Grave index]
+- 1870 Brady Twp, Williams Co., Ohio; 1880 Scott Twp, Linn Co., Kansas (La Cygne is in Linn Co.) [Likely: census indexes]
+- 1900 Kansas City, Mo.: Adolph, b. May 1856 [sic] Ohio, m. 1881, wife Julia V, sons J Edgar and Harold [Confirmed: 1900 census index]
+- 1930 Ann Arbor, living with son John E. [Confirmed: 1930 census index]
+- Mother possibly Rebecca Swisher (a 1910 Brady Twp Adolph, b. 1854, lives with her) [Hypothesis]
 ### P26. Oliver Thomas Kirkpatrick / P27. Arabelle Sopheonia Leach
 ### P28. Walter W. Dean / P29. Emily Burroughs
+- Walter b. 25 Oct 1842 Michigan; d. 10 Jun 1923, Traverse Twp, Grand Traverse Co.; son of Samuel Dean and Roby Jackson [Confirmed: Michigan Death Certificates 1921-1952 index]
+- Civil War veteran: 1890 Veterans Schedule, Traverse City; GAR cemetery index [Likely: indexes]
+- m. 1874; 1870 Neosho Falls, Kansas; 1880 Murphysboro, Illinois, with Emily and children Don S. and S. Roba; 1900-1920 Traverse City [Likely: census indexes]
+- Wife "Emily Borrough" on son Samuel's death certificate [Confirmed: index]
+
+## Generation 6
+### P56. Samuel Dean / P57. Roby Jackson
+- Parents of P28 [Confirmed: his 1923 death certificate index]
 ### P30. Frank L. Hurd / P31. Harriet Goodsell
+- Frank b. ~1853 DeWitt, Mich.; m. "Hattie E. Goodsell" 1880, Wacousta, Watertown Twp, Clinton Co. [Confirmed: Michigan Marriages index]
+- Other children named with them: Herbert E. Hurd (death cert.), Clarence L. Hurd (marriage) [Confirmed: indexes]
+- A Frank L. Hurd Civil War pension, Michigan, 1899 [Hypothesis: may be him or another]
+
+### P22. Victor B. Zeman / P23. Rosalie Abrams
+- Parents of P11 [Confirmed: 1926 NYC marriage index; 1920 Manhattan census]

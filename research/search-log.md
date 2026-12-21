@@ -25,3 +25,7 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | FamilySearch | P4 | Walter Durie b. 1918-23 | Walter Durie b. Jan 1920, Parkland FL; nothing naming parents |
 | 2026-12-21 | FamilySearch | P4 | Durie, death place Jamaica | No Jamaican Durie deaths indexed |
 | 2026-12-21 | Web search | P4 | "Walter Durie" Kingston obituary | Nothing found |
+| 2026-12-21 | FamilySearch | P11 | Mary Zeman b. 1906-11 New York | FOUND: 1926 Manhattan marriage to Colin Clancarty "Milhardo", parents Victor and Rosalie Abrams |
+| 2026-12-21 | FamilySearch | P24 | Adolph Swisher | FOUND: Adolphus Irving Swisher 1853-1933; 1870, 1880, 1900, 1930 censuses |
+| 2026-12-21 | FamilySearch | P28 | Walter W Dean, Traverse City | FOUND: death cert. 1923 naming Samuel Dean and Roby Jackson |
+| 2026-12-21 | FamilySearch | P30+P31 | Frank L Hurd x Harriet Goodsell | FOUND: 1880 Wacousta marriage |

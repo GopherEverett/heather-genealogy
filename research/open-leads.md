@@ -28,3 +28,6 @@
 | 24 | P20 | Bushy Park estate and Devon House purchase | Jamaica Archives (Spanish Town) deeds; Jamaica Gleaner archive 1923-28 | Open |
 | 25 | P20 | When did the Melhados own Devon House: 1911 (war record) or 1923 (jamaicagreathouses)? | Jamaica Gleaner archive; Jamaica Archives deeds | Open |
 | 26 | P4 | Walter's death in Kingston 2007 (death certificate names his parents only sometimes; informant may be family), and his birth c.1920 Kingston naming his parents. No Durie death in the FamilySearch Jamaica index | Ask Colin for year/place of death and his grandparents' names; Jamaica Registrar General (RGD) certificates; Gleaner obituaries | Open |
+| 27 | P10+P11 | 1936 Florida divorce vs 1940 census as a married couple | Florida divorce file, Dade Co.; 1940 census image | Open |
+| 28 | P28 | Walter W. Dean's Civil War unit and pension file | 1890 Veterans Schedule image; NARA pension index; Fold3 | Open |
+| 29 | P24 | Adolphus Swisher's parents (Rebecca?) in Williams Co., Ohio | 1860/1870 census, Brady Twp | Open |
