@@ -29,3 +29,4 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | FamilySearch | P24 | Adolph Swisher | FOUND: Adolphus Irving Swisher 1853-1933; 1870, 1880, 1900, 1930 censuses |
 | 2026-12-21 | FamilySearch | P28 | Walter W Dean, Traverse City | FOUND: death cert. 1923 naming Samuel Dean and Roby Jackson |
 | 2026-12-21 | FamilySearch | P30+P31 | Frank L Hurd x Harriet Goodsell | FOUND: 1880 Wacousta marriage |
+| 2026-12-21 | FamilySearch | P8+P9 | Durie, spouse Alice | FOUND: 1916 Newton MA marriage naming both sets of parents |

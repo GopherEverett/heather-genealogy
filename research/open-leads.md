@@ -31,3 +31,6 @@
 | 27 | P10+P11 | 1936 Florida divorce vs 1940 census as a married couple | Florida divorce file, Dade Co.; 1940 census image | Open |
 | 28 | P28 | Walter W. Dean's Civil War unit and pension file | 1890 Veterans Schedule image; NARA pension index; Fold3 | Open |
 | 29 | P24 | Adolphus Swisher's parents (Rebecca?) in Williams Co., Ohio | 1860/1870 census, Brady Twp | Open |
+| 30 | P8 | Walter Randolph Durie's WWI draft card (indexed "Walker"): birth date and place, address | FamilySearch WWI Draft Registration image | Open |
+| 31 | P8, P16, P17 | Where Walter Randolph was born (Scotland? Jamaica? US?) and the Durie-Clough marriage | 1911 England census image; Scottish records (ScotlandsPeople) | Open |
+| 32 | P9, P18, P19 | Alice Chase Hopkins's birth ~1886, probably Massachusetts or Pennsylvania (Lippincott is a Philadelphia/New Jersey name) | Massachusetts births; 1900 census | Open |

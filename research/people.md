@@ -35,7 +35,8 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - A "Walter Durie", b. Jan 1920, of Parkland, Florida, is therefore probably someone else [Hypothesis, set aside 2026-12-21]
 - "Walter Alexander Durie", 26, b. Jamaica, arriving New York 1948 [Likely: NY Passenger Lists index, https://www.familysearch.org/ark:/61903/1:1:QVP8-ZLN1. Image not yet viewed]
 - Also "Walter A Durie", b. ~1920 Jamaica, arriving New York 1929, and "W A Durie" at San Francisco 1937 [Hypothesis: same man as a child/youth]
-- A Walter Randolph Durie, b. ~1876, British, travelled often between Jamaica and the US 1908-1920, died 30 June 1933 (probate London 1935), and a Doris Durie was born at Kingston about 1898: possibly his grandfather and aunt, or father [Hypothesis: surname and place only]
+- Son of P8 Walter Randolph Durie and P9 Alice Chase Hopkins [Likely: Family (Colin Durie, via John), 2026-12-21]
+- "W A Durie", b. ~1920 Jamaica, arriving San Francisco 1937 with "Alice Durie", b. ~1886 [Likely: San Francisco Passenger Lists index; probably mother and son]
 - Father of P2 Colin David Durie [Likely: Family (John)]
 
 ### P5. Rosemary Melhado
@@ -105,6 +106,22 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Mother of P3 [Confirmed: 1950 census above]
 
 ## Generation 4: great-grandparents
+### P8. Walter Randolph Durie
+- Father of P4 [Likely: Family (Colin Durie)]
+- Birth: about 1876 [Confirmed: age 40 at 1916 marriage]; "British" on passenger lists
+- Married P9 10 June 1916, Newton (Newton Centre), Middlesex Co., Massachusetts [Confirmed: Massachusetts State Vital Records index, https://www.familysearch.org/ark:/61903/1:1:Q28J-12S7]
+- Son of P16 James Durie and P17 Martha Louisa Clough [Confirmed: same record]
+- Travel: Philadelphia 1908 (with Doris, b. ~1898 Kingston); Ellis Island 1911, 1914, 1916, 1920; Key West 1918 [Likely: passenger indexes]
+- An earlier family: Doris Durie, b. ~1898 Kingston, probably his daughter by a first marriage, so Walter Alexander's half-sister [Hypothesis]
+- Possibly in England in 1911 ("Walter Randolp Durie", 1911 census) [Hypothesis]
+- Death: 30 June 1933; probate London 16 Jan 1935 [Likely: England & Wales probate index]
+
+### P9. Alice Chase Hopkins
+- Mother of P4 [Likely: Family (Colin Durie)]
+- Birth: about 1886 [Confirmed: age 30 at 1916 marriage]
+- Daughter of P18 Elisha B. Hopkins and P19 Emma L. Lippincott [Confirmed: 1916 marriage index]
+- "Alice Chase Durie" is named on a WWI draft registration card, probably as her husband's contact [Likely: index]
+
 ### P12. John Edgar Swisher Sr
 - Father of P6 [Confirmed: 1920, 1930, 1940 censuses]
 - Birth: about 1883, La Cygne, Kansas [Confirmed: Iowa County Marriages index, https://www.familysearch.org/ark:/61903/1:1:XJ8D-NW5]; 1883-1966 [Hypothesis: shared tree LHRB-HL9]
@@ -140,6 +157,10 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Mother of P10 Colin [Likely: same household and same years; not yet a record naming Colin]
 
 ## Generation 5: great-great-grandparents
+### P16. James Durie / P17. Martha Louisa Clough
+- Parents of P8 [Confirmed: 1916 marriage index]
+### P18. Elisha B. Hopkins / P19. Emma L. Lippincott
+- Parents of P9 [Confirmed: 1916 marriage index]
 Each named only once so far, as a parent on their child's marriage record. No dates or places yet.
 ### P24. Adolphus Irving Swisher / P25. Julia V. Hungerford
 - Adolphus b. 10 May 1853 Ohio, d. 6 Jun 1933, buried Forest Hill, Ann Arbor [Likely: Find a Grave index]
