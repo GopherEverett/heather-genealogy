@@ -29,7 +29,9 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Name order is Walter Alexander [Likely: Family (John), corrected 2026-12-20]
 - Birth: Jamaica [Likely: Family (John), 2026-12-20]; about 1920-22, Kingston [Likely: records below, if they are him]
 - "Walter Durie", 19, b. Kingston, Jamaica, crossing from Canada at Montreal, 4 Jun 1939, ship Lady Rodney [Likely: US Border Crossings index, https://www.familysearch.org/ark:/61903/1:1:XPMK-SQ7]
-- "Walter Durie", b. January 1920, residence Parkland, Broward Co., Florida [Hypothesis: US Residence Database index; fits Colin's own Broward County addresses]
+- **Never left Jamaica** to live; he stayed when Rosemary and Colin were in the US [Likely: Family (Colin Durie, via John), 2026-12-21]
+  So the 1939 and 1948 records, if they are him, are trips, not emigration; his death should be in Jamaica
+- A "Walter Durie", b. Jan 1920, of Parkland, Florida, is therefore probably someone else [Hypothesis, set aside 2026-12-21]
 - "Walter Alexander Durie", 26, b. Jamaica, arriving New York 1948 [Likely: NY Passenger Lists index, https://www.familysearch.org/ark:/61903/1:1:QVP8-ZLN1. Image not yet viewed]
 - Also "Walter A Durie", b. ~1920 Jamaica, arriving New York 1929, and "W A Durie" at San Francisco 1937 [Hypothesis: same man as a child/youth]
 - A Walter Randolph Durie, b. ~1876, British, travelled often between Jamaica and the US 1908-1920, died 30 June 1933 (probate London 1935), and a Doris Durie was born at Kingston about 1898: possibly his grandfather and aunt, or father [Hypothesis: surname and place only]

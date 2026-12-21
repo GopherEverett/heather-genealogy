@@ -23,3 +23,4 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | FamilySearch | P10 | Melhado b. 1890-92 Jamaica | Colin's own birth not indexed |
 | 2026-12-21 | Web / CWGC | P10 sib | Melhado WWI | FOUND: 2nd Lt Owen Stirling Melhado d. 7 Dec 1915, Malta |
 | 2026-12-21 | FamilySearch | P4 | Walter Durie b. 1918-23 | Walter Durie b. Jan 1920, Parkland FL; nothing naming parents |
+| 2026-12-21 | FamilySearch | P4 | Durie, death place Jamaica | No Jamaican Durie deaths indexed |
