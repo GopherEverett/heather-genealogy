@@ -32,3 +32,7 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | FamilySearch | P8+P9 | Durie, spouse Alice | FOUND: 1916 Newton MA marriage naming both sets of parents |
 | 2026-12-21 | FamilySearch | P8 | Walker Randolph Durie | FOUND: WWI draft card b. 24 Dec 1875; Find a Grave Southend-on-Sea |
 | 2026-12-21 | FamilySearch | P9, P18 | Hopkins, father Elisha, mother Lippincott | FOUND: Alice's 1970 Mexico City death; sister Louise; Elisha b. 1857 |
+| 2026-12-21 | Web search | P8, P16 | "James Durie" Clough Jamaica; "Walter Randolph Durie" | Nothing relevant |
+| 2026-12-21 | Web / cantab.net | P20 | Melhado family site (Peter Brunning) | Daniel & Judith Melhado, Kingston then London; daughter Rebecca m. Jacob Aaron Henriques Melhado. No Reginald |
+| 2026-12-21 | FamilySearch (signed out) | P20 | Reginald Melhado b. 1850-68 | Only 10 results while signed out; redo signed in |
+| 2026-12-21 | UCL LBS / Bentley | P20, P28 | Bushy Park estate page; Michigan Civil War index | Both pages failed to load |

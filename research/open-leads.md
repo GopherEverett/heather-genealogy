@@ -35,3 +35,4 @@
 | 31 | P8, P16, P17 | Where Walter Randolph was born (Scotland? Jamaica? US?) and the Durie-Clough marriage | 1911 England census image; Scottish records (ScotlandsPeople) | Open |
 | 32 | P9 | Alice's birthplace (US per 1889 arrival; Jamaica per 1937 index) | Massachusetts births 1885-87; the Hopkins child in Jamaica civil registration | Open |
 | 33 | P9 | Why Mexico City? Alice died there in 1970; Walter Randolph also appears in Mexico City civil registration | Mexico, Distrito Federal, Civil Registration images | Open |
+| 34 | P20 | Reginald Ernest Henriques Melhado's parents. The compound "Henriques Melhado" also appears in Jacob Aaron Henriques Melhado (m. Rebecca, daughter of Daniel and Judith Melhado of Kingston, then London) and Charles Hananel Henriques Melhado (Old Harbour, 1892): probably the same kin group | FamilySearch Jamaica births c.1855-65 (sign-in needed); Kingston synagogue registers; family site cantab.net/users/peter.brunning/melhado | Open |
