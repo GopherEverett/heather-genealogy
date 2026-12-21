@@ -171,6 +171,10 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 ## Generation 5: great-great-grandparents
 ### P16. James Durie / P17. Martha Louisa Clough
 - Parents of P8 [Confirmed: 1916 marriage index]
+- 1881: their children Walter R (5), James N (4) and Olivia E C (1), all b. Bradford, were listed as grandchildren of the head of a Manningham household (piece 4464, folio 108). The head's name is not in the index, so he or she is probably a Clough or Durie grandparent [Confirmed: 1881 census index, https://www.familysearch.org/ark:/61903/1:1:Q27T-W5X5]
+- 1891: Martha T. Durie, 36, b. ~1855 Yorkshire, **widowed**, stationer's assistant, head of household in Bradford St James (St Augustine parish), with sons Walter (15, indexed "Walter K") and James (14, office boy). So James Durie died between 1881 and 1891 [Confirmed: 1891 census index, https://www.familysearch.org/ark:/61903/1:1:76FW-4MM]
+- Son James Norman Durie d. 19 Oct 1942, Leeds district; probate Wakefield 16 Dec 1942 [Likely: GRO death index; probate calendar index]
+- No marriage for James Durie and Martha Clough found yet in the FamilySearch England indexes (searched 1865-1880). A James Durie d. 18 Apr 1884 (index says b. 1860) is too young unless the age is wrong [Hypothesis]
 ### P18. Elisha Baker Hopkins / P19. Emma Louise Lippincott
 - Parents of P9 [Confirmed: 1916 marriage index; 1970 death registration]
 - Elisha b. 12 Sep 1857, Massachusetts; passport application 1919, New York [Confirmed: US Passport Applications index]
@@ -186,7 +190,8 @@ Each named only once so far, as a parent on their child's marriage record. No da
 ### P26. Oliver Thomas Kirkpatrick / P27. Arabelle Sopheonia Leach
 ### P28. Walter W. Dean / P29. Emily Burroughs
 - Walter b. 25 Oct 1842 Michigan; d. 10 Jun 1923, Traverse Twp, Grand Traverse Co.; son of Samuel Dean and Roby Jackson [Confirmed: Michigan Death Certificates 1921-1952 index]
-- Civil War veteran: 1890 Veterans Schedule, Traverse City; GAR cemetery index [Likely: indexes]
+- Civil War veteran: 1890 Veterans Schedule, Traverse City; GAR cemetery index [Likely: indexes]. The index entries give no regiment; the unit is only on the schedule image
+- Veterans Administration pension payment card, d. 10 Jun 1923, so he drew a federal pension [Confirmed: index, https://www.familysearch.org/ark:/61903/1:1:K6HK-4NK]
 - m. 1874; 1870 Neosho Falls, Kansas; 1880 Murphysboro, Illinois, with Emily and children Don S. and S. Roba; 1900-1920 Traverse City [Likely: census indexes]
 - Wife "Emily Borrough" on son Samuel's death certificate [Confirmed: index]
 

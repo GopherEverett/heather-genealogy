@@ -38,3 +38,8 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | UCL LBS / Bentley | P20, P28 | Bushy Park estate page; Michigan Civil War index | Both pages failed to load |
 | 2026-12-21 | FamilySearch | P20 | Reginald Melhado (signed in) | FOUND: 1886 St Catherine marriage naming Abraham Melhado and Isaac Dolphy; tree LDJ8-6CR |
 | 2026-12-21 | FamilySearch | P8 | Walter Durie b. 1874-77 | FOUND: 1881 Manningham and 1911 Sampford Brett censuses, b. Bradford |
+| 2026-12-21 | FamilySearch | P28 | Walter W Dean, Traverse City 1890 | 1890 Veterans Schedule and VA pension card indexes found; neither gives regiment |
+| 2026-12-21 | Web search | P28 | "Walter W. Dean" Michigan regiment | Nothing; a Walter W. Deane, Co. H 1st Mich., was Mexican War, not ours |
+| 2026-12-21 | FamilySearch | P16, P17 | James Durie x Martha Clough marriage, England 1865-80 | Not found; only the 1916 Massachusetts record |
+| 2026-12-21 | FamilySearch | P16, P17 | James Durie, England 1865-80 | FOUND: 1891 Bradford census, Martha T. Durie widowed with Walter and James |
+| 2026-12-21 | FamilySearch | P16 | James Durie death, Bradford 1878-91 | Only a 1884 death with b. 1860; not matched |
