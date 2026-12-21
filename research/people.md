@@ -171,10 +171,15 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 ## Generation 5: great-great-grandparents
 ### P16. James Durie / P17. Martha Louisa Clough
 - Parents of P8 [Confirmed: 1916 marriage index]
-- 1881: their children Walter R (5), James N (4) and Olivia E C (1), all b. Bradford, were listed as grandchildren of the head of a Manningham household (piece 4464, folio 108). The head's name is not in the index, so he or she is probably a Clough or Durie grandparent [Confirmed: 1881 census index, https://www.familysearch.org/ark:/61903/1:1:Q27T-W5X5]
-- 1891: Martha T. Durie, 36, b. ~1855 Yorkshire, **widowed**, stationer's assistant, head of household in Bradford St James (St Augustine parish), with sons Walter (15, indexed "Walter K") and James (14, office boy). So James Durie died between 1881 and 1891 [Confirmed: 1891 census index, https://www.familysearch.org/ark:/61903/1:1:76FW-4MM]
+- **Marriage:** James Durie and Martha Louisa Clough, Sep quarter 1875, Bradford, vol 9b p 292 (both names on the same page) [Confirmed: FreeBMD GRO marriage index]
+- Children's births, all Bradford: Walter Randolph Mar qtr 1876 (9b 185); James Norman Jun qtr 1877 (9b 162); Olivia Emma E. Jun qtr 1880 (9b 157) [Confirmed: FreeBMD GRO birth index]
+- Martha Louisa Clough: b. Sep qtr 1854, Bradford (9b 100) [Confirmed: FreeBMD]; d. Dec qtr 1892, Bradford, aged 38 (9b 24) [Confirmed: FreeBMD]. Walter was about 16 and James 15
+- 1861: Martha Louisa Clough, 6, "daughter in law" (i.e. stepdaughter) of Squire Hanson, brick maker, Green Aire Place, Bradford, with mother Rebbecca Hanson (45, b. Todmorden) and siblings William Henry Clough (15) and Elizabeth Rebecca Clough (11) [Confirmed: 1861 census index, https://www.familysearch.org/ark:/61903/1:1:M7D8-CTS]
+- 1871: Martha L. Clough still with Squire and Rebecca Hanson, Bradford [Confirmed: 1871 census index, https://www.familysearch.org/ark:/61903/1:1:VBZW-V4Z]
+- 1881: Manningham (piece 4464, folio 108). Head Rebecca Hanson, 64, widow, "income from her son & daughter"; daughter "Mary L Durie", 26 (index misreading of Martha L.); son Thomas J. Hanson, 20; grandchildren Walter R. (5), James N. (4), Olivia E. C. (1). **James Durie is not in the household** [Confirmed: 1881 census index, https://www.familysearch.org/ark:/61903/1:1:Q27T-W58F]
+- 1891: Martha T. [sic] Durie, 36, widow, stationer's assistant, Bradford St James, with sons Walter (15) and James (14, office boy) [Confirmed: 1891 census index, https://www.familysearch.org/ark:/61903/1:1:76FW-4MM]
+- James Durie: no death in the England and Wales index 1876-1892 (FreeBMD, all districts). He may have died in Scotland or abroad, or left the family [Hypothesis]
 - Son James Norman Durie d. 19 Oct 1942, Leeds district; probate Wakefield 16 Dec 1942 [Likely: GRO death index; probate calendar index]
-- No marriage for James Durie and Martha Clough found yet in the FamilySearch England indexes (searched 1865-1880). A James Durie d. 18 Apr 1884 (index says b. 1860) is too young unless the age is wrong [Hypothesis]
 ### P18. Elisha Baker Hopkins / P19. Emma Louise Lippincott
 - Parents of P9 [Confirmed: 1916 marriage index; 1970 death registration]
 - Elisha b. 12 Sep 1857, Massachusetts; passport application 1919, New York [Confirmed: US Passport Applications index]
@@ -196,6 +201,11 @@ Each named only once so far, as a parent on their child's marriage record. No da
 - Wife "Emily Borrough" on son Samuel's death certificate [Confirmed: index]
 
 ## Generation 6
+### P35. Rebecca Clough, later Hanson (mother of P17)
+- b. ~1816 Todmorden; mother of Martha Louisa Clough [Confirmed: 1881 census names both, as head and daughter]
+- Widowed from Mr. Clough (name unknown) before 1858; m. Squire Hanson Sep qtr 1858, Bradford, 9b 62 (both names on the page) [Confirmed: FreeBMD]
+- Son Thomas Jowett Hanson b. 1861; maiden name Jowett per tree L8TY-32C [Hypothesis]
+- P34 (Martha's Clough father): unknown. Next: Martha's 1854 baptism, or the 1851 census of the Clough family in Bradford
 ### P40. Abraham Henriques Melhado / P41. Rebecca Rodriques
 - Abraham: father of P20 [Confirmed: 1886 marriage index]; 1820-1888, m. Rebecca Rodriques 28 Jul 1852 [Hypothesis: tree LZDG-NNL]
 - Other sons per tree: Charles Harcourt (1857-1907), Hubert George (1859-1932), Abraham Arthur (1866-1931) Henriques Melhado

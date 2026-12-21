@@ -43,3 +43,9 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | FamilySearch | P16, P17 | James Durie x Martha Clough marriage, England 1865-80 | Not found; only the 1916 Massachusetts record |
 | 2026-12-21 | FamilySearch | P16, P17 | James Durie, England 1865-80 | FOUND: 1891 Bradford census, Martha T. Durie widowed with Walter and James |
 | 2026-12-21 | FamilySearch | P16 | James Durie death, Bradford 1878-91 | Only a 1884 death with b. 1860; not matched |
+| 2026-12-21 | FreeBMD | P8, P16, P17 | Durie, all events, 1865-1892 | FOUND: marriage Sep 1875 Bradford 9b 292; births Walter Randolph 1876, James Norman 1877, Olivia Emma E 1880; death Martha Louisa 1892 aged 38. No James Durie death |
+| 2026-12-21 | FreeBMD | P17 | Martha Clough marriages 1875; births 1850-58 | FOUND: Martha Louisa Clough, Sep 1875 Bradford 9b 292 (matches); birth Sep 1854 Bradford |
+| 2026-12-21 | FamilySearch | P17, P35 | Martha Louisa Clough b. 1853-55 Bradford | FOUND: 1861 and 1871 with stepfather Squire Hanson and mother Rebecca |
+| 2026-12-21 | FreeBMD | P35 | Squire Hanson / Rebecca Clough marriages 1854-61 | FOUND: Sep 1858 Bradford 9b 62, same page |
+| 2026-12-21 | FamilySearch | P35 | Rebecca Hanson, Manningham 1881 | FOUND: head of the 1881 Durie household |
+| 2026-12-21 | FamilySearch | P34 | Clough father via sibling Elizabeth Rebecca / Rebecca Clough 1851 | Not found |
