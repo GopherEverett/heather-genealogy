@@ -49,3 +49,9 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | FreeBMD | P35 | Squire Hanson / Rebecca Clough marriages 1854-61 | FOUND: Sep 1858 Bradford 9b 62, same page |
 | 2026-12-21 | FamilySearch | P35 | Rebecca Hanson, Manningham 1881 | FOUND: head of the 1881 Durie household |
 | 2026-12-21 | FamilySearch | P34 | Clough father via sibling Elizabeth Rebecca / Rebecca Clough 1851 | Not found |
+| 2026-12-21 | FamilySearch | P5 | Rosemary Durie b. 1927-31 | FOUND: NY arrivals 1951, 1952, 1953 (Rosemary V), 1955; 1955 image gives Cherry Garden, Jamaica |
+| 2026-12-21 | FamilySearch | P4+P5 | Durie x Melhado marriage; Walter Durie marriages 1944-52 | Not found |
+| 2026-12-21 | FamilySearch | P4 | 1948 passenger list image | Read: 8 King Street, Kingston; store manager; single |
+| 2026-12-21 | Web search | P4+P5 | "Durie" "Melhado" marriage 1948 | FOUND: NYT 3 Jul 1948 headline, wedding in Jamaica that day. Article not opened |
+| 2026-12-21 | FamilySearch | P4 | Durie births Jamaica 1918-24 | Only travel records; no civil birth entry |
+| 2026-12-21 | FamilySearch | P5 | Rosemary's 1929 NYC birth | Not searchable online for 1929; lead 21 stays open |

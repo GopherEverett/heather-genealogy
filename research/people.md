@@ -33,7 +33,7 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
   So the 1939 and 1948 records, if they are him, are trips, not emigration
 - Death: 2007, Kingston, Jamaica [Likely: Family (Colin Durie, via John), 2026-12-21]
 - A "Walter Durie", b. Jan 1920, of Parkland, Florida, is therefore probably someone else [Hypothesis, set aside 2026-12-21]
-- "Walter Alexander Durie", 26, b. Jamaica, arriving New York 1948 [Likely: NY Passenger Lists index, https://www.familysearch.org/ark:/61903/1:1:QVP8-ZLN1. Image not yet viewed]
+- "Walter Alexander Durie", 26, b. Jamaica, arriving New York by KLM air, June 1948; address 8 King Street, Kingston, Jamaica; store manager; marital column appears to read S (single); British passport issued Jamaica 1948 [Likely: NY Passenger Lists, image viewed 2026-12-21, https://www.familysearch.org/ark:/61903/1:1:QVP8-ZLN1]
 - Also "Walter A Durie", b. ~1920 Jamaica, arriving New York 1929, and "W A Durie" at San Francisco 1937 [Hypothesis: same man as a child/youth]
 - Son of P8 Walter Randolph Durie and P9 Alice Chase Hopkins [Likely: Family (Colin Durie, via John), 2026-12-21]
 - "W A Durie", b. ~1920 Jamaica, arriving San Francisco 1937 with "Alice Durie", b. ~1886 [Likely: San Francisco Passenger Lists index; probably mother and son]
@@ -49,6 +49,9 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
   sister Colleen, at Westport, Connecticut, in 1940; in Great Neck, NY in 1935 [Likely: 1940 census index, https://www.familysearch.org/ark:/61903/1:1:K71S-VR8].
   Graded Likely, not Confirmed: the family confirms Westport and her father's name, but no single record yet names her both as Colin Melhado's daughter and as Colin Durie's mother.
 - So "born most likely Jamaica" was probably her father's birthplace, not hers: the census and a 1932 passenger list give New York [Likely]
+- **Marriage to P4:** New York Times, 3 July 1948, headline "Miss Melhado's Plans; She Will Be Bride Today of W. A. Durie in Jamaica, B.W.I." So married 3 Jul 1948 in Jamaica [Likely: NYT headline seen in the nytimes.com 1948 site map via web search; article itself not read]
+- Middle name Victoria: "Rosemary Victoria Melhado to marry Walter Alexander Durie" [Hypothesis: MyHeritage name-page summary]; a "Rosemary V Durie" arrives New York 1953 [Likely: passenger index, https://www.familysearch.org/ark:/61903/1:1:2H7P-P6P]. Victoria fits her grandfather Victor Zeman
+- As Rosemary Durie: arrivals at New York 1951, 1952 (ship Traunstein, b. USA), 1953, 1955 (Queen Elizabeth). The 1955 manifest gives "Durie, Rosemary, Cherry Garden, Jamaica BWI", born New York [Likely: passenger list image viewed, https://www.familysearch.org/ark:/61903/1:1:2HC8-B5M]
 - Sister: Colleen Irene Melhado, b. 12 Feb 1928 New York, d. 2006 [Confirmed: NUMIDENT index]
 
 ### P10. Colin Clancarty Melhado

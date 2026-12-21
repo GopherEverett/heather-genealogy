@@ -19,7 +19,7 @@
 | 15 | P12-P15 | Kirkpatrick and Hurd maiden names | FOUND: 1911 Iowa and 1915 Michigan marriages, both naming parents | Done |
 | 16 | P4 | Walter Alexander Durie (name confirmed by John): view the 1948 and 1929 arrival images for birth date, parents, address | NY Passenger Lists images on FamilySearch | Open |
 | 17 | P2 | Colin D Durie arrival at New York 1953: view the image for his parents and birthplace | FamilySearch image | Open |
-| 18 | P4+P5 | Durie-Melhado marriage, probably ~1947-48 in New York or Connecticut | NYC Marriage Index (1950-95 on FamilySearch; earlier at NYC Municipal Archives / reclaimtherecords); Connecticut | Open |
+| 18 | P4+P5 | FOUND: married 3 Jul 1948 in Jamaica (NYT announcement headline). Next: the Jamaican marriage register entry, and the NYT article text (parents, church) | Jamaica RGD; NYT archive (via a library) | Partly done |
 | 19 | P5 | Test the Rosemary Melhado candidate | Family (Colin Durie): father Colin, grew up in Westport | Done |
 | 20 | P24-P31 | Gen 5 couples: dates, places, census households | Kansas/Iowa censuses (Swisher, Kirkpatrick); Michigan censuses (Dean in Traverse City, Hurd in Clinton Co.) | Open |
 | 21 | P5 | Rosemary's 1929 New York birth record, naming Colin Melhado and Mary Zeman | NYC birth index (Reclaim the Records / NYC Municipal Archives) | Open |
@@ -37,3 +37,4 @@
 | 33 | P9 | Why Mexico City? Alice died there in 1970; Walter Randolph also appears in Mexico City civil registration | Mexico, Distrito Federal, Civil Registration images | Open |
 | 34 | P20 | DONE for father (Abraham Melhado, 1886 marriage). Still open: his mother (tree says Rebecca Rodriques). The compound "Henriques Melhado" also appears in Jacob Aaron Henriques Melhado (m. Rebecca, daughter of Daniel and Judith Melhado of Kingston, then London) and Charles Hananel Henriques Melhado (Old Harbour, 1892): probably the same kin group | FamilySearch Jamaica births c.1855-65 (sign-in needed); Kingston synagogue registers; family site cantab.net/users/peter.brunning/melhado | Open |
 | 35 | P34, P35 | Martha Louisa Clough's father (d. before 1858) and Rebecca's maiden name (Jowett?) | 1854 baptism; 1851 census; Clough-Jowett marriage c.1840-45 | Open |
+| 36 | P4 | Walter Alexander's exact birth date and birth registration, c.1920-22 Kingston. Not in the FamilySearch Jamaica civil registration index; 1939 border crossing has no image | Jamaica RGD; 1948 passport application (Jamaica Archives) | Open |
