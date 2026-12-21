@@ -31,7 +31,7 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - "Walter Durie", 19, b. Kingston, Jamaica, crossing from Canada at Montreal, 4 Jun 1939, ship Lady Rodney [Likely: US Border Crossings index, https://www.familysearch.org/ark:/61903/1:1:XPMK-SQ7]
 - **Never left Jamaica** to live; he stayed when Rosemary and Colin were in the US [Likely: Family (Colin Durie, via John), 2026-12-21]
   So the 1939 and 1948 records, if they are him, are trips, not emigration
-- Death: Kingston, Jamaica, between 2007 and 2010 [Likely: Family (Colin Durie, via John), 2026-12-21]
+- Death: 2007, Kingston, Jamaica [Likely: Family (Colin Durie, via John), 2026-12-21]
 - A "Walter Durie", b. Jan 1920, of Parkland, Florida, is therefore probably someone else [Hypothesis, set aside 2026-12-21]
 - "Walter Alexander Durie", 26, b. Jamaica, arriving New York 1948 [Likely: NY Passenger Lists index, https://www.familysearch.org/ark:/61903/1:1:QVP8-ZLN1. Image not yet viewed]
 - Also "Walter A Durie", b. ~1920 Jamaica, arriving New York 1929, and "W A Durie" at San Francisco 1937 [Hypothesis: same man as a child/youth]
