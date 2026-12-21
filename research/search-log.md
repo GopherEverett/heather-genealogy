@@ -19,3 +19,7 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-20 | FamilySearch | P14+P15 | Samuel Dean x Frances Hurd | FOUND: 1915 DeWitt MI marriage naming both sets of parents |
 | 2026-12-20 | FamilySearch | P10 | Colin Melhado | FOUND: b. 7 Jun 1891 Kingston; naturalization 1946; draft 1942; divorce 1936; NUMIDENT names Mary Zeman |
 | 2026-12-20 | Web | P20 | Reginald Melhado Devon House | jamaicagreathouses.com: bought Devon House 1923, sold 1928 |
+| 2026-12-21 | FamilySearch | P20 | Melhado, father Reginald | FOUND: 7 children of Reginald Ernest Henriques Melhado and Irene Dolphy |
+| 2026-12-21 | FamilySearch | P10 | Melhado b. 1890-92 Jamaica | Colin's own birth not indexed |
+| 2026-12-21 | Web / CWGC | P10 sib | Melhado WWI | FOUND: 2nd Lt Owen Stirling Melhado d. 7 Dec 1915, Malta |
+| 2026-12-21 | FamilySearch | P4 | Walter Durie b. 1918-23 | Walter Durie b. Jan 1920, Parkland FL; nothing naming parents |

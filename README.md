@@ -34,7 +34,7 @@ parent–child link counts as Confirmed only when **one record names both genera
 
 ## Where the research stands
 
-Twenty-two of 255 ancestral positions are filled. The Swisher and Dean side is documented through
+Twenty-three of 255 ancestral positions are filled. The Swisher and Dean side is documented through
 five generations, back to Kansas, Iowa and Michigan. On the Durie side, Heather's grandmother Rosemary
 Melhado leads back to a Kingston, Jamaica family that once owned Devon House.
 

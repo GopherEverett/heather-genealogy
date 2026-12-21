@@ -23,6 +23,8 @@
 | 19 | P5 | Test the Rosemary Melhado candidate | Family (Colin Durie): father Colin, grew up in Westport | Done |
 | 20 | P24-P31 | Gen 5 couples: dates, places, census households | Kansas/Iowa censuses (Swisher, Kirkpatrick); Michigan censuses (Dean in Traverse City, Hurd in Clinton Co.) | Open |
 | 21 | P5 | Rosemary's 1929 New York birth record, naming Colin Melhado and Mary Zeman | NYC birth index (Reclaim the Records / NYC Municipal Archives) | Open |
-| 22 | P10, P20 | Colin's 1891 Kingston birth registration naming Reginald and the mother | FamilySearch "Jamaica, Civil Registration, 1878-2000" (images, partly indexed) | Open |
-| 23 | P10 | The six Melhado brothers; who died in WWI | Commonwealth War Graves Commission; UK RAF and Army records; ship lists 1917-22 | Open |
+| 22 | P10, P20, P21 | Colin's 1891 Kingston birth registration naming Reginald and Irene: not in the index; browse Kingston 1891 birth images | FamilySearch "Jamaica, Civil Registration" images | Open |
+| 23 | P10 | The Melhado brothers in WWI | FOUND: Owen Stirling, d. 1915 Malta (CWGC). Colin RAF 1918 | Done; Colin's RAF record still to view |
 | 24 | P20 | Bushy Park estate and Devon House purchase | Jamaica Archives (Spanish Town) deeds; Jamaica Gleaner archive 1923-28 | Open |
+| 25 | P20 | When did the Melhados own Devon House: 1911 (war record) or 1923 (jamaicagreathouses)? | Jamaica Gleaner archive; Jamaica Archives deeds | Open |
+| 26 | P4 | Walter Durie b. Jan 1920, Parkland FL: death record or obituary naming parents | Florida Death Index; obituaries; SSDI | Open |

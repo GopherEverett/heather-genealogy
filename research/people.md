@@ -29,9 +29,10 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Name order is Walter Alexander [Likely: Family (John), corrected 2026-12-20]
 - Birth: Jamaica [Likely: Family (John), 2026-12-20]; about 1920-22, Kingston [Likely: records below, if they are him]
 - "Walter Durie", 19, b. Kingston, Jamaica, crossing from Canada at Montreal, 4 Jun 1939, ship Lady Rodney [Likely: US Border Crossings index, https://www.familysearch.org/ark:/61903/1:1:XPMK-SQ7]
+- "Walter Durie", b. January 1920, residence Parkland, Broward Co., Florida [Hypothesis: US Residence Database index; fits Colin's own Broward County addresses]
 - "Walter Alexander Durie", 26, b. Jamaica, arriving New York 1948 [Likely: NY Passenger Lists index, https://www.familysearch.org/ark:/61903/1:1:QVP8-ZLN1. Image not yet viewed]
 - Also "Walter A Durie", b. ~1920 Jamaica, arriving New York 1929, and "W A Durie" at San Francisco 1937 [Hypothesis: same man as a child/youth]
-- A Walter Randolph Durie, b. ~1876, British, travelled often between Jamaica and the US 1908-1920, and a Doris Durie was born at Kingston about 1898: possibly his father and aunt [Hypothesis: surname and place only]
+- A Walter Randolph Durie, b. ~1876, British, travelled often between Jamaica and the US 1908-1920, died 30 June 1933 (probate London 1935), and a Doris Durie was born at Kingston about 1898: possibly his grandfather and aunt, or father [Hypothesis: surname and place only]
 - Father of P2 Colin David Durie [Likely: Family (John)]
 
 ### P5. Rosemary Melhado
@@ -55,7 +56,12 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Naturalized 10 Jan 1946, Bridgeport, Connecticut [Confirmed: index]
 - Death: Oct 1973, Onondaga Co., New York [Likely: SSDI]
 - One of six brothers who came to the US; one or two died in the First World War [Likely: Family (Colin Durie); the account says both]
-- Son of P20 Reginald Melhado [Likely: Family (Colin Durie)]
+- Son of P20 Reginald Melhado [Likely: Family (Colin Durie)]. His 1891 birth registration, which would name both parents, is not in the FamilySearch index; Reginald's other children were registered 1887-1903 [see P20]
+- Siblings found (children of Reginald Melhado and Irene Dolphy): Isis Gladys (b. 14 May 1887, Old Harbour; m. Lionel De Mercado, NYC 1913);
+  **Owen Stirling (b. 3 Jun 1892, Old Harbour)**; Allan L. (b. ~1897 Kingston; m. NYC 1927); Donald Ivan (b. 16 Apr 1898; d. Detroit 10 Aug 1944); Edmund (b. ~1903 Kingston; m. NYC 1928)
+  [Confirmed: Jamaica Civil Registration, NYC Marriage Records and Michigan Death Certificates indexes, each naming Reginald and Irene]
+- Brother 2nd Lt Owen Stirling Melhado, 5th Bn attd 11th Bn Yorkshire Regiment, died 7 Dec 1915 at Cottonera Hospital, Malta, of wounds received at Suvla Bay, Gallipoli; buried Marsa Jewish Cemetery, Malta, grave 7; son of Reginald and Irene Melhado, of Devon House, Halfway Tree, Kingston [Confirmed: CWGC casualty 116721; jewsfww.uk/owen-stirling-melhado-2862.php]
+  This fits "1 died in war". A Lew Jack Melhado (d. 1918) is a different family (son of Johnas Melhado).
 
 ### P11. Mary Zeman
 - "Mary Melhado", 31, b. New York, wife of Colin, 1940 Westport [Confirmed: 1940 census index]
@@ -114,11 +120,17 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Birth: about 1893, Clinton County, Michigan [Confirmed: 1915 marriage index]; d. 1962 [Hypothesis: tree 2ZVP-GHL]
 - Daughter of P30 Frank L. Hurd and P31 Harriet Goodsell [Confirmed: 1915 marriage index]
 
-### P20. Reginald Melhado
+### P20. Reginald Ernest Henriques Melhado
 - Father of P10 [Likely: Family (Colin Durie)]
+- Full name from his children's birth registrations, 1887 and 1892, Old Harbour, St Catherine [Confirmed: Jamaica Civil Registration index, Isis Gladys and Owen Sterling]
+- Address Devon House, Halfway Tree, Kingston, in Owen's 1915 war record, with the year 1911 beside the address [Likely: jewsfww.uk; this is earlier than the 1923 purchase date given by jamaicagreathouses.com, so one of the two dates needs checking]
 - Family held the Bushy Park estate near Old Harbour, Jamaica, and bought Devon House after selling it [Likely: Family (Colin Durie)]
   (note: Old Harbour is in St Catherine parish, on the Clarendon border)
 - "The mansion was sold to Reginald Melhado in 1923"; he kept 11 acres and sold it in 1928 to Cecil Lindo [Likely: jamaicagreathouses.com/devonhouse]
+
+### P21. Dinah Irene Dolphy
+- Wife of P20; mother of Isis, Owen, Allan, Donald and Edmund [Confirmed: indexes above]
+- Mother of P10 Colin [Likely: same household and same years; not yet a record naming Colin]
 
 ## Generation 5: great-great-grandparents
 Each named only once so far, as a parent on their child's marriage record. No dates or places yet.
