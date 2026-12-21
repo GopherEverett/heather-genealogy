@@ -109,7 +109,9 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 ### P8. Walter Randolph Durie
 - Father of P4 [Likely: Family (Colin Durie)]
 - Birth: **24 December 1875** [Confirmed: WWI Draft Registration, New York City, indexed as "Walker Randolph Durie"; citizenship Jamaica; contact Alice Chase Durie; https://www.familysearch.org/ark:/61903/1:1:7JGJ-DWMM]
-  (Find a Grave gives 24 Nov 1875); "British" on passenger lists; birthplace not yet known
+  (Find a Grave gives 24 Nov 1875); "British" on passenger lists
+- Birthplace: **Bradford, Yorkshire, England** [Likely: 1881 census, Manningham, Bradford, "Walter R Durie", 5, grandson in the household, with James N (4) and Olivia E C (1), https://www.familysearch.org/ark:/61903/1:1:Q27T-W5XQ; 1911 census, Sampford Brett, Somerset, "Walter Randolp Durie", b. ~1876 St Paul's, Bradford]
+- Siblings, probably: James Norman Durie (b. ~1877) and Olivia E. Durie (b. ~1880), both later travelling [Likely: passenger indexes]
 - Married P9 10 June 1916, Newton (Newton Centre), Middlesex Co., Massachusetts [Confirmed: Massachusetts State Vital Records index, https://www.familysearch.org/ark:/61903/1:1:Q28J-12S7]
 - Son of P16 James Durie and P17 Martha Louisa Clough [Confirmed: same record]
 - Travel: Philadelphia 1908 (with Doris, b. ~1898 Kingston); Ellis Island 1911, 1914, 1916, 1920; Key West 1918 [Likely: passenger indexes]
@@ -149,7 +151,12 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 - Daughter of P30 Frank L. Hurd and P31 Harriet Goodsell [Confirmed: 1915 marriage index]
 
 ### P20. Reginald Ernest Henriques Melhado
-- Father of P10 [Likely: Family (Colin Durie)]
+- Father of P10 [Likely: Family (Colin Durie); a shared tree, LDJ8-6CR, also lists Colin among his 8 children]
+- Birth: 9 Jan 1863, Darlington, Old Harbour, St Catherine; death 15 Feb 1950, St Andrew [Likely: shared tree with 27 sources; passenger lists give b. 1863 Kingston]
+- Married P21 11 Aug 1886, St Catherine; son of P40 Abraham Melhado; bride daughter of P42 Isaac Dolphy [Confirmed: Jamaica Civil Registration index, https://www.familysearch.org/ark:/61903/1:1:K5MC-SLH]
+- Children per tree: Iris/Isis Gladys 1887-1928, Reginald 1888, Vernon Kenric 1889-1938, Colin Clancarty 1891-1973, Owen Sterling 1892-1915, Allan Lloyd 1897-1957, Donald Ivan 1898-1944, Edmund 1902-1946 [Likely]
+  That is seven sons, six of whom lived in the US; Owen died in the war. This matches Colin Durie's "he and 5 brothers"
+- Frequent voyages to New York 1886-1941 [Likely: passenger indexes]
 - Full name from his children's birth registrations, 1887 and 1892, Old Harbour, St Catherine [Confirmed: Jamaica Civil Registration index, Isis Gladys and Owen Sterling]
 - Address Devon House, Halfway Tree, Kingston, in Owen's 1915 war record, with the year 1911 beside the address [Likely: jewsfww.uk; this is earlier than the 1923 purchase date given by jamaicagreathouses.com, so one of the two dates needs checking]
 - Family held the Bushy Park estate near Old Harbour, Jamaica, and bought Devon House after selling it [Likely: Family (Colin Durie)]
@@ -158,6 +165,7 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 
 ### P21. Dinah Irene Dolphy
 - Wife of P20; mother of Isis, Owen, Allan, Donald and Edmund [Confirmed: indexes above]
+- Daughter of P42 Isaac Dolphy [Confirmed: 1886 marriage index]; 1864-1937 [Hypothesis: tree LZK8-7YG]
 - Mother of P10 Colin [Likely: same household and same years; not yet a record naming Colin]
 
 ## Generation 5: great-great-grandparents
@@ -183,6 +191,12 @@ Each named only once so far, as a parent on their child's marriage record. No da
 - Wife "Emily Borrough" on son Samuel's death certificate [Confirmed: index]
 
 ## Generation 6
+### P40. Abraham Henriques Melhado / P41. Rebecca Rodriques
+- Abraham: father of P20 [Confirmed: 1886 marriage index]; 1820-1888, m. Rebecca Rodriques 28 Jul 1852 [Hypothesis: tree LZDG-NNL]
+- Other sons per tree: Charles Harcourt (1857-1907), Hubert George (1859-1932), Abraham Arthur (1866-1931) Henriques Melhado
+  (an "Abraham Arthur Melhado", Jamaican coffee and sugar merchant, was in England in 1901: cantab.net Melhado pages)
+### P42. Isaac Dolphy
+- Father of P21 [Confirmed: 1886 marriage index]
 ### P56. Samuel Dean / P57. Roby Jackson
 - Parents of P28 [Confirmed: his 1923 death certificate index]
 ### P30. Frank L. Hurd / P31. Harriet Goodsell

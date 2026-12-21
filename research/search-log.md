@@ -36,3 +36,5 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | Web / cantab.net | P20 | Melhado family site (Peter Brunning) | Daniel & Judith Melhado, Kingston then London; daughter Rebecca m. Jacob Aaron Henriques Melhado. No Reginald |
 | 2026-12-21 | FamilySearch (signed out) | P20 | Reginald Melhado b. 1850-68 | Only 10 results while signed out; redo signed in |
 | 2026-12-21 | UCL LBS / Bentley | P20, P28 | Bushy Park estate page; Michigan Civil War index | Both pages failed to load |
+| 2026-12-21 | FamilySearch | P20 | Reginald Melhado (signed in) | FOUND: 1886 St Catherine marriage naming Abraham Melhado and Isaac Dolphy; tree LDJ8-6CR |
+| 2026-12-21 | FamilySearch | P8 | Walter Durie b. 1874-77 | FOUND: 1881 Manningham and 1911 Sampford Brett censuses, b. Bradford |
