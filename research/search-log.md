@@ -30,3 +30,5 @@ Every search, including the ones that found nothing, so nobody repeats them.
 | 2026-12-21 | FamilySearch | P28 | Walter W Dean, Traverse City | FOUND: death cert. 1923 naming Samuel Dean and Roby Jackson |
 | 2026-12-21 | FamilySearch | P30+P31 | Frank L Hurd x Harriet Goodsell | FOUND: 1880 Wacousta marriage |
 | 2026-12-21 | FamilySearch | P8+P9 | Durie, spouse Alice | FOUND: 1916 Newton MA marriage naming both sets of parents |
+| 2026-12-21 | FamilySearch | P8 | Walker Randolph Durie | FOUND: WWI draft card b. 24 Dec 1875; Find a Grave Southend-on-Sea |
+| 2026-12-21 | FamilySearch | P9, P18 | Hopkins, father Elisha, mother Lippincott | FOUND: Alice's 1970 Mexico City death; sister Louise; Elisha b. 1857 |

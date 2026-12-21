@@ -108,19 +108,23 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 ## Generation 4: great-grandparents
 ### P8. Walter Randolph Durie
 - Father of P4 [Likely: Family (Colin Durie)]
-- Birth: about 1876 [Confirmed: age 40 at 1916 marriage]; "British" on passenger lists
+- Birth: **24 December 1875** [Confirmed: WWI Draft Registration, New York City, indexed as "Walker Randolph Durie"; citizenship Jamaica; contact Alice Chase Durie; https://www.familysearch.org/ark:/61903/1:1:7JGJ-DWMM]
+  (Find a Grave gives 24 Nov 1875); "British" on passenger lists; birthplace not yet known
 - Married P9 10 June 1916, Newton (Newton Centre), Middlesex Co., Massachusetts [Confirmed: Massachusetts State Vital Records index, https://www.familysearch.org/ark:/61903/1:1:Q28J-12S7]
 - Son of P16 James Durie and P17 Martha Louisa Clough [Confirmed: same record]
 - Travel: Philadelphia 1908 (with Doris, b. ~1898 Kingston); Ellis Island 1911, 1914, 1916, 1920; Key West 1918 [Likely: passenger indexes]
 - An earlier family: Doris Durie, b. ~1898 Kingston, probably his daughter by a first marriage, so Walter Alexander's half-sister [Hypothesis]
 - Possibly in England in 1911 ("Walter Randolp Durie", 1911 census) [Hypothesis]
-- Death: 30 June 1933; probate London 16 Jan 1935 [Likely: England & Wales probate index]
+- Death: 30 June 1933; probate London 16 Jan 1935 [Likely: England & Wales probate index]; buried Southend-on-Sea, Essex [Likely: Find a Grave index]
 
 ### P9. Alice Chase Hopkins
 - Mother of P4 [Likely: Family (Colin Durie)]
 - Birth: about 1886 [Confirmed: age 30 at 1916 marriage]
 - Daughter of P18 Elisha B. Hopkins and P19 Emma L. Lippincott [Confirmed: 1916 marriage index]
-- "Alice Chase Durie" is named on a WWI draft registration card, probably as her husband's contact [Likely: index]
+- "Alice Chase Durie" is the contact on her husband's WWI draft card [Confirmed: index]
+- Death: 26 Feb 1970, Benito Juárez, Mexico City, as "Alice Hopkins Lippencot", b. 1886, parents Elisha Baker Hopkins and Emma Louise Lippencot, spouse Walter Randolph Durie [Confirmed: Mexico, Distrito Federal, Civil Registration index]
+- Arrived Boston 1889 aged ~3, b. United States [Likely: Boston Passenger Lists index]; 1910 at home in Newton Ward 6 [Confirmed: 1910 census]
+- Sister Louise Lippincott Hopkins, b. ~1898, m. Hughes Richardson, Newton 1920; brother Richard [Confirmed: indexes]
 
 ### P12. John Edgar Swisher Sr
 - Father of P6 [Confirmed: 1920, 1930, 1940 censuses]
@@ -159,8 +163,11 @@ Numbers are ahnentafel positions: a person's father is 2n, mother 2n+1.
 ## Generation 5: great-great-grandparents
 ### P16. James Durie / P17. Martha Louisa Clough
 - Parents of P8 [Confirmed: 1916 marriage index]
-### P18. Elisha B. Hopkins / P19. Emma L. Lippincott
-- Parents of P9 [Confirmed: 1916 marriage index]
+### P18. Elisha Baker Hopkins / P19. Emma Louise Lippincott
+- Parents of P9 [Confirmed: 1916 marriage index; 1970 death registration]
+- Elisha b. 12 Sep 1857, Massachusetts; passport application 1919, New York [Confirmed: US Passport Applications index]
+- 1910: Newton Ward 6, Middlesex Co., Mass., with Emma and children Alice, Richard, Louise [Confirmed: 1910 census]
+- A child of "Elisha Hopkins" and "Emma Lippincotte" is in Jamaica's civil registration, so the family lived in Jamaica for a time [Likely: index; not yet opened]
 Each named only once so far, as a parent on their child's marriage record. No dates or places yet.
 ### P24. Adolphus Irving Swisher / P25. Julia V. Hungerford
 - Adolphus b. 10 May 1853 Ohio, d. 6 Jun 1933, buried Forest Hill, Ann Arbor [Likely: Find a Grave index]
