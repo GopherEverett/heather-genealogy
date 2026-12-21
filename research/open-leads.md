@@ -27,4 +27,4 @@
 | 23 | P10 | The Melhado brothers in WWI | FOUND: Owen Stirling, d. 1915 Malta (CWGC). Colin RAF 1918 | Done; Colin's RAF record still to view |
 | 24 | P20 | Bushy Park estate and Devon House purchase | Jamaica Archives (Spanish Town) deeds; Jamaica Gleaner archive 1923-28 | Open |
 | 25 | P20 | When did the Melhados own Devon House: 1911 (war record) or 1923 (jamaicagreathouses)? | Jamaica Gleaner archive; Jamaica Archives deeds | Open |
-| 26 | P4 | Walter's death in Jamaica, and his birth c.1920 Kingston naming his parents. No Durie death in the FamilySearch Jamaica index | Ask Colin for year/place of death and his grandparents' names; Jamaica Registrar General (RGD) certificates; Gleaner obituaries | Open |
+| 26 | P4 | Walter's death in Kingston 2007-10 (death certificate names his parents only sometimes; informant may be family), and his birth c.1920 Kingston naming his parents. No Durie death in the FamilySearch Jamaica index | Ask Colin for year/place of death and his grandparents' names; Jamaica Registrar General (RGD) certificates; Gleaner obituaries | Open |
